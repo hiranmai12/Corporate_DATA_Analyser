@@ -100,9 +100,9 @@ Corporate-Data-Analysis-Tool/
 ### Dataset Preview
 ![Dataset Preview](images/CDA2.png)
 
-### Analysis Results
 ![Analysis Results](images/CDA3.png)
 
-### Data Visualization
+### Analysis Results
 ![Data Visualization](images/CDA4.png)
+### Data Visualization
 ![Data Visualization](images/CDA5.png)
